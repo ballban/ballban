@@ -1,148 +1,181 @@
 meta:
-  direction: ltr
-  language: ko
+  lang: ko
+  title: 정 다빈 - 이력서
+  pdfFilename: Dabin_Jung_Resume_KR.pdf
+  updated: "2026-12-25"
 
-basic:
+ui:
+  nav:
+    - code: en
+      label: EN
+    - code: ja
+      label: JA
+    - code: kr
+      label: KR
+    - code: cn
+      label: CN
+  downloadPdfLabel: PDF 다운로드
+  sectionTitles:
+    profile: 프로필
+    experience: 경력
+    skills: 기술
+    education: 학력
+    certifications: 자격증
+    languages: 언어
+  labels:
+    techStack: 기술 스택
+    scale: 규모
+
+header:
   name: 정 다빈
-  title: 시니어 소프트웨어 엔지니어 | .NET 백엔드 & Angular
-  avatar:
-    show: false
-    path: /images/profile.png
-
-contact:
+  role: 시니어 소프트웨어 엔지니어 | .NET 백엔드 & Angular
   location: 도쿄, 일본
   email: ballban@hotmail.com
-  linkedin: jungdabin
   github: ballban
+  linkedin: jungdabin
 
 profile:
-  show: true
-  order: 1
-  title: 프로필
-  description: |
-    제조, 핀테크, 엔터프라이즈 도메인에서 C#/.NET과 SQL Server로 업무용 웹 시스템을 구축해 온 6년 이상의 경력을 가진 시니어 소프트웨어 엔지니어.
-    - ASP.NET/.NET Core, 애플리케이션 서비스 개발, 데이터베이스 설계, SQL 성능 튜닝에 강한 백엔드 중심 엔지니어.
+  summary: 제조, 핀테크, 엔터프라이즈 도메인에서 C#/.NET과 SQL Server로 업무용 웹 시스템을 구축해 온 6년 이상의 경력을 가진 시니어 소프트웨어 엔지니어.
+  highlights:
+    - ASP.NET/.NET Core, RESTful API 개발, 데이터베이스 설계, SQL 성능 튜닝에 강한 백엔드 중심 엔지니어.
     - 최근 프로젝트에서는 Angular/TypeScript 개발까지 영역을 확장하여 엔터프라이즈 웹 애플리케이션용 대시보드 및 리포트 기능을 구현.
-    - Azure 자격증을 보유하고 있으며 Azure DevOps 워크플로우와 개인 Azure 기반 배포 경험을 갖추고 있음.
+    - Azure 자격증(AZ-204)을 보유하고 있으며 Azure DevOps 워크플로우와 클라우드 배포 실무 경험을 갖추고 있음.
 
 experience:
-  show: true
-  order: 2
-  title: 경력
-  items:
-    - role: 시니어 애널리스트 / 백엔드 개발자
-      company: Avanade Inc.
-      date: "2023년 12월 - 현재"
-      location: 도쿄, 일본
-      tags: 정규직
-      description: |
-        - **반도체 제조사 내부 데이터 분석 플랫폼 (2024년 11월 - 현재)**
-          - 데이터 처리, ETL 워크플로우, 대시보드, 리포팅을 담당하는 제조 분석용 내부 플랫폼.
-          - .NET Core, EF Core, Angular, SQL Server
-          - 팀 규모 6~20명, 약 11.5만 LOC, 대시보드 18개 페이지, API 44개
-          - Angular로 대시보드 화면을 구축하고 C# 애플리케이션 서비스를 구현. ETL 및 데이터 처리 워크플로우를 지원하면서 인덱싱과 실행 계획 최적화를 통해 SQL Server의 집계 중심 쿼리 성능을 튜닝.
-        - **엔터프라이즈 시스템 설계 및 디지털 트랜스포메이션 프로젝트 (2024년 4월 - 2024년 10월)**
-          - 기존에 Excel로 수작업 처리하던 복잡한 고객 업무 흐름을 웹 시스템으로 전환한 상위 설계 프로젝트.
-          - 요구사항 분석, 시스템 설계, 데이터베이스 설계, 애플리케이션 서비스 설계, 워터폴 개발
-          - 팀 규모 6~20명, 오프쇼어 개발팀과 협업, 화면 100개 이상, 데이터베이스 스키마 50개 이상
-          - 복잡한 고객 요구사항과 Excel 기반 업무 흐름을 실용적인 웹 시스템으로 전환하도록 요구사항 분석과 상위 설계를 주도. DB 스키마, 애플리케이션 서비스 명세, 화면 설계를 정의하고 오프쇼어 개발팀의 전달 일정도 관리.
+  - company: Avanade Inc.
+    employmentType: 정규직
+    period: 2023년 12월 - 2026년 11월
+    title: 시니어 애널리스트 / 백엔드 개발자
+    location: 도쿄, 일본
+    projects:
+      - name: 반도체 제조사 내부 데이터 분석 플랫폼
+        period: 2024년 11월 - 2026년 11월
+        description: 반도체 제조 리포팅 및 내부 데이터 분석 플랫폼.
+        techStack: .NET Core, EF Core, Angular, SQL Server
+        scale: 6~20명 규모의 협업 팀
+        bullets:
+          - 반도체 제조 리포팅용 Angular/TypeScript 분석 대시보드 18개 페이지와 C#/.NET Core API 44개를 구축.
+          - 인덱싱 및 실행 계획 최적화를 통해 집계 부하가 높은 SQL Server 쿼리 성능을 개선.
+          - 6~20명 규모의 협업 팀에서 ETL 및 데이터 처리 워크플로우를 지원.
+      - name: 엔터프라이즈 시스템 설계 및 디지털 트랜스포메이션 프로젝트
+        period: 2024년 4월 - 2024년 10월
+        description: 요구사항 분석, 시스템/DB/API 설계, 워터폴 개발.
+        techStack: 요구사항 분석, 시스템/DB/API 설계, 워터폴 개발
+        scale: 6~20명 팀 (오프쇼어 개발팀 협업)
+        bullets:
+          - Excel 수작업 업무를 웹 시스템으로 전환하기 위한 요구사항 분석 및 상위 설계를 주도(화면 100개 이상, DB 스키마 50개 이상).
+          - DB 스키마, API 명세, 화면 설계를 정의하고 오프쇼어 개발팀의 전달 일정을 관리(6~20명 팀).
 
-    - role: 소프트웨어 엔지니어
-      company: Growth & Communications Inc.
-      date: "2021년 10월 - 2023년 11월"
-      location: 도쿄, 일본
-      tags: 정규직
-      description: |
-        - **중고차 거래 및 수출 플랫폼 개발·유지보수 (2023년 1월 - 2023년 11월)**:
-          - 10년 이상 운영되어 온 레거시 웹 플랫폼의 신규 기능 개발과 유지보수를 담당.
-          - ASP.NET, .NET Framework, SQL Server, Redis, Jenkins, GCP
-          - 5명 팀, 100만 명 이상의 등록 사용자를 보유한 장기 운영 서비스
-          - 신규 페이지 설계 및 개발, 기존 기능 개선, 자동화 테스트와 배포 워크플로우 운영을 담당.
-        - **금융 투자 분석 시스템 백엔드 재구축 (2022년 5월 - 2022년 12월)**:
-          - 레거시 금융 투자 정보 백엔드 시스템 재구축 프로젝트.
-          - ASP.NET, .NET Framework, SQL Server, VBA, GAS
-          - 3명 팀, API 20개 이상
-          - 기존 기능을 이관 및 재구축했고, C#과 Google Apps Script로 자동화 테스트 도구를 만들어 테스트 지원과 수동 검증 작업 감소에 기여.
-        - **은행 시스템 OTP 개발 (2021년 10월 - 2022년 3월)**:
-          - 대형 은행 시스템의 OTP 인증 기능 개발.
-          - ASP.NET, .NET Framework, JavaScript, Oracle DB
-          - 5명 팀, 5개 화면
-          - 보안 요구가 엄격한 은행 환경에서 OTP 인증 기능을 개발하고, 엄격한 보안 및 품질 기준 아래 변경 사항을 제공.
+  - company: Growth & Communications Inc.
+    employmentType: 정규직
+    period: 2021년 10월 - 2023년 11월
+    title: 소프트웨어 엔지니어
+    location: 도쿄, 일본
+    projects:
+      - name: 중고차 거래 및 수출 플랫폼
+        period: 2023년 1월 - 2023년 11월
+        description: 10년 이상 운영되고 등록 사용자 100만 명 이상을 보유한 레거시 웹 플랫폼.
+        techStack: ASP.NET, .NET Framework, SQL Server, Redis, Jenkins, GCP
+        scale: 5명 팀
+        bullets:
+          - 10년 이상 운영되고 등록 사용자 100만 명 이상을 보유한 레거시 웹 플랫폼의 신규 페이지 개발 및 기능 개선을 수행.
+          - Jenkins 기반 자동화 테스트 및 배포 파이프라인을 운영하여 지속적인 운영 릴리스를 지원.
+      - name: 금융 투자 분석 시스템 백엔드 재구축
+        period: 2022년 5월 - 2022년 12월
+        description: 레거시 백엔드 기능 이관·재구축 및 자동화 테스트 도구 구축.
+        techStack: ASP.NET, .NET Framework, SQL Server, VBA, Google Apps Script
+        scale: 3명 팀
+        bullets:
+          - API 20개 이상 규모의 레거시 백엔드 기능을 이관 및 재구축.
+          - C#과 Google Apps Script로 자동화 테스트 도구를 구축하여 검증 절차를 간소화하고 수동 테스트 공수를 절감.
+      - name: 은행 시스템 OTP 인증 개발
+        period: 2021년 10월 - 2022년 3월
+        description: 엄격한 보안 및 품질 기준 아래 대형 은행 시스템의 OTP 인증 기능 개발.
+        techStack: ASP.NET, .NET Framework, JavaScript, Oracle DB
+        scale: 5명 팀
+        bullets:
+          - 엄격한 보안 및 품질 기준 아래 대형 은행 시스템의 OTP 인증 기능(5개 화면)을 개발·배포.
 
-    - role: 소프트웨어 엔지니어
-      company: W2 Solution Co., Ltd.
-      date: "2020년 12월 - 2021년 9월"
-      location: 도쿄, 일본
-      tags: 정규직
-      description: |
-        - **전자상거래 제품 개발 (2020년 12월 - 2021년 8월)**:
-          - 온라인 스토어 구축을 위한 자체 전자상거래 플랫폼으로, 표준 제품과 고객별 커스터마이징 버전을 함께 제공.
-          - ASP.NET, C#, .NET Framework, SQL Server
-          - 커스터마이징 제품 팀 3명, 표준 제품 팀 20명, 고객별 커스터마이징 버전 20개 이상
-          - 주로 고객 맞춤형 버전의 신규 기능 개발과 버그 수정을 담당했고, 표준 제품의 기능 개발 및 유지보수에도 참여.
+  - company: W2 Solution Co., Ltd.
+    employmentType: 정규직
+    period: 2020년 12월 - 2021년 9월
+    title: 소프트웨어 엔지니어
+    location: 도쿄, 일본
+    projects:
+      - name: 전자상거래 제품 개발
+        period: 2020년 12월 - 2021년 8월
+        description: 고객 맞춤형 버전 및 표준 제품 개발·유지보수.
+        techStack: ASP.NET, C#, .NET Framework, SQL Server
+        scale: 3명 팀 (맞춤형) / 20명 팀 (표준 제품)
+        bullets:
+          - 20개 이상의 고객 맞춤형 버전(3명 팀) 기능 개발·버그 수정을 담당하고 표준 제품(20명 팀) 개발 및 유지보수에도 참여.
 
-    - role: 주니어 소프트웨어 엔지니어
-      company: AVAIL Corporation
-      date: "2019년 8월 - 2020년 11월"
-      location: 도쿄, 일본
-      tags: 정규직
-      description: |
-        - **의류 관리 시스템 개발 (2019년 8월 - 2020년 11월)**:
-          - 의류 업무용 핵심 시스템 유지보수 및 커스터마이징.
-          - VB.NET, C#, SQL
-          - 2명 팀
+  - company: AVAIL Corporation
+    employmentType: 정규직
+    period: 2019년 8월 - 2020년 11월
+    title: 주니어 소프트웨어 엔지니어
+    location: 도쿄, 일본
+    projects:
+      - name: 의류 관리 시스템 개발
+        period: 2019년 8월 - 2020년 11월
+        description: 데이터 결함 근본 원인 분석 및 SQL 쿼리 최적화.
+        techStack: VB.NET, C#, SQL
+        scale: 2명 팀
+        bullets:
           - 데이터 결함의 근본 원인을 분석하고 SQL 쿼리를 최적화하여 시스템 안정성과 유지보수성을 개선.
 
+skills:
+  - category: 백엔드
+    items:
+      - C#
+      - .NET Core
+      - .NET Framework
+      - ASP.NET
+      - EF Core
+      - RESTful API
+      - VB.NET
+  - category: 프론트엔드
+    items:
+      - Angular
+      - TypeScript
+      - JavaScript
+      - HTML5
+      - CSS3
+  - category: 데이터베이스 및 캐시
+    items:
+      - SQL Server
+      - Oracle
+      - Redis
+  - category: 클라우드 및 DevOps
+    items:
+      - Azure
+      - Azure DevOps
+      - GCP
+      - Jenkins
+      - GitHub Actions
+      - CI/CD
+
 education:
-  show: true
-  order: 3
-  title: 학력
-  items:
-    - degree: 회계학 전공 경영학 학사
-      location: 베이징, 중국
-      institution: 칭화대학교
-      date: "2010년 9월 - 2015년 6월"
-      link: "https://www.tsinghua.edu.cn/"
+  - school: 칭화대학교
+    url: https://www.tsinghua.edu.cn/
+    period: 2010년 9월 - 2015년 6월
+    degree: 회계학 전공 경영학 학사
+    location: 베이징, 중국
 
-skill:
-  show: true
-  order: 4
-  title: 기술
-  items:
-    - name: 백엔드
-      item: ["C#", ".NET Framework", ".NET Core", "애플리케이션 서비스", "ASP.NET", "VB.NET"]
-    - name: 프론트엔드
-      item: ["Angular", "TypeScript", "JavaScript", "HTML5", "CSS3"]
-    - name: 데이터베이스 및 캐시
-      item: ["SQL Server", "Oracle", "Redis"]
-    - name: 클라우드 및 DevOps
-      item: ["Azure", "Azure DevOps", "GCP", "Jenkins", "GitHub Actions", "CI/CD"]
+certifications:
+  - name: Azure Developer Associate (AZ-204)
+    year: "2024"
+  - name: Azure Fundamentals (AZ-900)
+    year: "2024"
+  - name: Python 3 Certified Data Analyst Examination (Japan)
+    year: "2022"
 
-certification:
-  show: true
-  order: 5
-  title: 자격증
-  items:
-    - title: "Azure Developer Associate (AZ-204)"
-      date: "2024"
-    - title: "Azure Fundamentals (AZ-900)"
-      date: "2024"
-    - title: "Python 3 Certified Data Analyst Examination (Japan)"
-      date: "2022"
-
-language:
-  show: true
-  order: 6
-  title: 언어
-  items:
-    - idiom: 한국어
-      level: 모국어
-    - idiom: 중국어
-      level: 모국어
-    - idiom: 일본어
-      level: 비즈니스 수준 / N1
-    - idiom: 영어
-      level: 실무 활용 가능 / TOEIC 855
-
-interest:
-  show: false
+languages:
+  - name: 한국어
+    level: 모국어
+  - name: 중국어
+    level: 모국어
+  - name: 일본어
+    level: 비즈니스 수준 / N1
+  - name: 영어
+    level: 실무 활용 가능 / TOEIC 855

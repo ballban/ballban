@@ -1,148 +1,181 @@
 meta:
-  direction: ltr
-  language: zh
+  lang: zh
+  title: 郑 多斌 - 简历
+  pdfFilename: Dabin_Jung_Resume_CN.pdf
+  updated: "2026-12-25"
 
-basic:
+ui:
+  nav:
+    - code: en
+      label: EN
+    - code: ja
+      label: JA
+    - code: kr
+      label: KR
+    - code: cn
+      label: CN
+  downloadPdfLabel: 下载 PDF
+  sectionTitles:
+    profile: 个人简介
+    experience: 工作经历
+    skills: 技能
+    education: 教育背景
+    certifications: 认证证书
+    languages: 语言能力
+  labels:
+    techStack: 技术栈
+    scale: 规模
+
+header:
   name: 郑 多斌
-  title: 高级软件工程师 | .NET 后端与 Angular
-  avatar:
-    show: false
-    path: /images/profile.png
-
-contact:
+  role: 高级软件工程师 | .NET 后端与 Angular
   location: 东京, 日本
   email: ballban@hotmail.com
-  linkedin: jungdabin
   github: ballban
+  linkedin: jungdabin
 
 profile:
-  show: true
-  order: 1
-  title: 个人简介
-  description: |
-    拥有 6 年以上经验的高级软件工程师，长期在制造业、金融科技和企业领域使用 C#/.NET 与 SQL Server 构建企业级 Web 系统。
-    - 偏后端方向，擅长 ASP.NET/.NET Core、应用服务开发、数据库设计以及 SQL 性能调优。
+  summary: 拥有 6 年以上经验的高级软件工程师，长期在制造业、金融科技和企业领域使用 C#/.NET 与 SQL Server 构建企业级 Web 系统。
+  highlights:
+    - 偏后端方向，擅长 ASP.NET/.NET Core、RESTful API 开发、数据库设计以及 SQL 性能调优。
     - 在近期项目中扩展到 Angular/TypeScript 开发，交付面向企业 Web 应用的仪表板与报表功能。
-    - 持有 Azure 认证，具备 Azure DevOps 工作流以及个人 Azure 部署实践经验。
+    - 持有 Azure 认证（AZ-204），具备 Azure DevOps 工作流与云端部署实践经验。
 
 experience:
-  show: true
-  order: 2
-  title: 工作经历
-  items:
-    - role: 高级分析师 / 后端开发工程师
-      company: Avanade Inc.
-      date: "2023年12月 - 至今"
-      location: 东京, 日本
-      tags: 全职
-      description: |
-        - **半导体制造商内部数据分析平台 (2024年11月 - 至今)**
-          - 面向制造数据处理、ETL 工作流、仪表板与报表的内部制造分析平台。
-          - .NET Core, EF Core, Angular, SQL Server
-          - 团队规模 6 至 20 人，约 11.5 万 LOC，18 个仪表板页面，44 个 API 接口
-          - 使用 Angular 构建仪表板页面，使用 C# 实现应用服务，支持 ETL 与数据处理工作流，并通过索引设计与执行计划优化，调优 SQL Server 在高聚合负载下的查询性能。
-        - **企业系统设计与数字化转型项目 (2024年4月 - 2024年10月)**
-          - 将原本通过 Excel 手工处理的复杂客户业务流程系统化的 Web 系统设计项目。
-          - 需求分析、系统设计、数据库设计、应用服务设计、瀑布开发
-          - 团队规模 6 至 20 人，与离岸开发团队协作；100+ 个页面，50+ 个数据库 Schema
-          - 主导需求分析和上游系统设计，将复杂客户需求与基于 Excel 的业务流程转化为可落地的 Web 系统；定义数据库 Schema、应用服务规格与界面设计，并管理离岸开发团队的交付进度。
+  - company: Avanade Inc.
+    employmentType: 全职
+    period: 2023年12月 - 2026年11月
+    title: 高级分析师 / 后端开发工程师
+    location: 东京, 日本
+    projects:
+      - name: 半导体制造商内部数据分析平台
+        period: 2024年11月 - 2026年11月
+        description: 面向半导体制造报表需求的数据分析平台。
+        techStack: .NET Core, EF Core, Angular, SQL Server
+        scale: 6–20 人跨职能团队
+        bullets:
+          - 面向制造报表需求，构建 18 个 Angular/TypeScript 分析仪表板页面与 44 个 C#/.NET Core API 接口。
+          - 通过索引设计与执行计划调优，优化高聚合负载下的 SQL Server 查询性能。
+          - 在 6–20 人跨职能团队中支持 ETL 与数据处理工作流。
+      - name: 企业系统设计与数字化转型项目
+        period: 2024年4月 - 2024年10月
+        description: 需求分析、系统/数据库/API 设计、瀑布开发。
+        techStack: 需求分析、系统/数据库/API 设计、瀑布开发
+        scale: 6–20 人团队（离岸开发团队协同）
+        bullets:
+          - 主导需求分析与上游系统设计，将复杂的 Excel 手工业务流程重构为 Web 系统（100+ 页面、50+ 数据库 Schema）。
+          - 定义数据库 Schema、API 规格与界面设计，并协同管理离岸开发团队的交付进度（6–20 人团队）。
 
-    - role: 软件工程师
-      company: Growth & Communications Inc.
-      date: "2021年10月 - 2023年11月"
-      location: 东京, 日本
-      tags: 全职
-      description: |
-        - **二手车交易与出口平台开发及维护 (2023年1月 - 2023年11月)**:
-          - 为已运行 10 年以上的遗留 Web 平台开发新功能并进行维护。
-          - ASP.NET, .NET Framework, SQL Server, Redis, Jenkins, GCP
-          - 5 人团队；长期运行的生产平台，注册用户超过 100 万
-          - 负责新页面的设计与开发、既有功能优化，以及自动化测试和部署流程管理。
-        - **金融投资分析系统后端重建 (2022年5月 - 2022年12月)**:
-          - 传统金融投资信息后台系统的重建项目。
-          - ASP.NET, .NET Framework, SQL Server, VBA, GAS
-          - 3 人团队；20+ 个 API 接口
-          - 迁移并重建既有功能，并使用 C# 与 Google Apps Script 开发自动化测试工具，以支持测试并减少人工验证工作量。
-        - **银行系统 OTP 开发 (2021年10月 - 2022年3月)**:
-          - 为大型银行系统开发 OTP 身份验证功能。
-          - ASP.NET, .NET Framework, JavaScript, Oracle DB
-          - 5 人团队；5 个页面
-          - 在安全要求极高的银行环境中开发 OTP 身份验证功能，并在严格的银行安全与质量标准下交付变更。
+  - company: Growth & Communications Inc.
+    employmentType: 全职
+    period: 2021年10月 - 2023年11月
+    title: 软件工程师
+    location: 东京, 日本
+    projects:
+      - name: 二手车交易与出口平台
+        period: 2023年1月 - 2023年11月
+        description: 运行 10 年以上、注册用户超 100 万的遗留 Web 平台。
+        techStack: ASP.NET, .NET Framework, SQL Server, Redis, Jenkins, GCP
+        scale: 5 人团队
+        bullets:
+          - 为运行 10 年以上、注册用户超 100 万的遗留 Web 平台开发新页面并优化现有功能。
+          - 维护基于 Jenkins 的自动化测试与部署流水线，保障持续的生产发布。
+      - name: 金融投资分析系统后端重建
+        period: 2022年5月 - 2022年12月
+        description: 遗留后端功能迁移重建与自动化测试工具开发。
+        techStack: ASP.NET, .NET Framework, SQL Server, VBA, Google Apps Script
+        scale: 3 人团队
+        bullets:
+          - 迁移并重建涵盖 20+ API 接口的遗留后端功能。
+          - 使用 C# 与 Google Apps Script 开发自动化测试工具，简化回归验证流程并减少人工测试工作量。
+      - name: 银行系统 OTP 身份验证开发
+        period: 2021年10月 - 2022年3月
+        description: 在严格的银行安全与质量标准下交付大型银行系统 OTP 身份验证功能。
+        techStack: ASP.NET, .NET Framework, JavaScript, Oracle DB
+        scale: 5 人团队
+        bullets:
+          - 在严格的银行安全与质量标准下，交付大型银行系统的 OTP 身份验证功能（5 个页面）。
 
-    - role: 软件工程师
-      company: W2 Solution Co., Ltd.
-      date: "2020年12月 - 2021年9月"
-      location: 东京, 日本
-      tags: 全职
-      description: |
-        - **电子商务产品开发 (2020年12月 - 2021年8月)**:
-          - 用于搭建在线商店的自研电商平台，同时提供标准版产品和面向客户的定制版。
-          - ASP.NET, C#, .NET Framework, SQL Server
-          - 定制版团队 3 人；标准版团队 20 人；20+ 个客户定制版本
-          - 主要负责客户定制版的新功能开发与缺陷修复，同时也参与标准版产品的功能开发与维护。
+  - company: W2 Solution Co., Ltd.
+    employmentType: 全职
+    period: 2020年12月 - 2021年9月
+    title: 软件工程师
+    location: 东京, 日本
+    projects:
+      - name: 电子商务产品开发
+        period: 2020年12月 - 2021年8月
+        description: 客户定制版与标准版电商产品开发与维护。
+        techStack: ASP.NET, C#, .NET Framework, SQL Server
+        scale: 3 人团队（定制版） / 20 人团队（标准版）
+        bullets:
+          - 负责 20+ 客户定制版（3 人团队）的功能开发与缺陷修复，并参与标准版产品（20 人团队）的开发与维护。
 
-    - role: 初级软件工程师
-      company: AVAIL Corporation
-      date: "2019年8月 - 2020年11月"
-      location: 东京, 日本
-      tags: 全职
-      description: |
-        - **服装管理系统开发 (2019年8月 - 2020年11月)**:
-          - 面向服装业务的核心系统维护与定制开发。
-          - VB.NET, C#, SQL
-          - 2 人团队
-          - 负责数据缺陷的根因分析，并优化 SQL 查询，以提升系统稳定性与可维护性。
+  - company: AVAIL Corporation
+    employmentType: 全职
+    period: 2019年8月 - 2020年11月
+    title: 初级软件工程师
+    location: 东京, 日本
+    projects:
+      - name: 服装管理系统开发
+        period: 2019年8月 - 2020年11月
+        description: 数据缺陷根因排查与 SQL 查询优化。
+        techStack: VB.NET, C#, SQL
+        scale: 2 人团队
+        bullets:
+          - 排查数据缺陷根因并优化 SQL 查询，提升系统稳定性与可维护性。
+
+skills:
+  - category: 后端
+    items:
+      - C#
+      - .NET Core
+      - .NET Framework
+      - ASP.NET
+      - EF Core
+      - RESTful API
+      - VB.NET
+  - category: 前端
+    items:
+      - Angular
+      - TypeScript
+      - JavaScript
+      - HTML5
+      - CSS3
+  - category: 数据库与缓存
+    items:
+      - SQL Server
+      - Oracle
+      - Redis
+  - category: 云与 DevOps
+    items:
+      - Azure
+      - Azure DevOps
+      - GCP
+      - Jenkins
+      - GitHub Actions
+      - CI/CD
 
 education:
-  show: true
-  order: 3
-  title: 教育背景
-  items:
-    - degree: 管理学学士（会计学）
-      location: 北京, 中国
-      institution: 清华大学
-      date: "2010年9月 - 2015年6月"
-      link: "https://www.tsinghua.edu.cn/"
+  - school: 清华大学
+    url: https://www.tsinghua.edu.cn/
+    period: 2010年9月 - 2015年6月
+    degree: 管理学学士（会计学）
+    location: 北京, 中国
 
-skill:
-  show: true
-  order: 4
-  title: 技能
-  items:
-    - name: 后端
-      item: ["C#", ".NET Framework", ".NET Core", "应用服务", "ASP.NET", "VB.NET"]
-    - name: 前端
-      item: ["Angular", "TypeScript", "JavaScript", "HTML5", "CSS3"]
-    - name: 数据库与缓存
-      item: ["SQL Server", "Oracle", "Redis"]
-    - name: 云与 DevOps
-      item: ["Azure", "Azure DevOps", "GCP", "Jenkins", "GitHub Actions", "CI/CD"]
+certifications:
+  - name: Azure Developer Associate (AZ-204)
+    year: "2024"
+  - name: Azure Fundamentals (AZ-900)
+    year: "2024"
+  - name: Python 3 Certified Data Analyst Examination (Japan)
+    year: "2022"
 
-certification:
-  show: true
-  order: 5
-  title: 认证证书
-  items:
-    - title: "Azure Developer Associate (AZ-204)"
-      date: "2024"
-    - title: "Azure Fundamentals (AZ-900)"
-      date: "2024"
-    - title: "Python 3 Certified Data Analyst Examination (Japan)"
-      date: "2022"
-
-language:
-  show: true
-  order: 6
-  title: 语言能力
-  items:
-    - idiom: 韩语
-      level: 母语
-    - idiom: 中文
-      level: 母语
-    - idiom: 日语
-      level: 商务熟练 / N1
-    - idiom: 英语
-      level: 工作熟练 / TOEIC 855
-
-interest:
-  show: false
+languages:
+  - name: 韩语
+    level: 母语
+  - name: 中文
+    level: 母语
+  - name: 日语
+    level: 商务熟练 / N1
+  - name: 英语
+    level: 工作熟练 / TOEIC 855
