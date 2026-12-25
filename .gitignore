@@ -1,7 +1,6 @@
-# Hugo generated files
-public/
-resources/_gen/
-.hugo_build.lock
+# Dependencies & build output
+node_modules/
+dist/
 
 # macOS
 .DS_Store
@@ -12,5 +11,3 @@ resources/_gen/
 *.swp
 *.swo
 *~
-.hugo-review/*
-CONTEXT.md

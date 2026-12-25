@@ -1,0 +1,22 @@
+{
+  "name": "ballban-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual resume built from YAML with Node.js, Handlebars, and Playwright PDF export",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "pdf": "node scripts/generate-pdf.mjs",
+    "build:all": "npm run validate && npm run build && npm run pdf"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "handlebars": "^4.7.10",
+    "js-yaml": "^5.6.1",
+    "playwright": "^1.66.1"
+  }
+}

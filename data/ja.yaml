@@ -1,0 +1,181 @@
+meta:
+  lang: ja
+  title: 鄭 多斌 - 職務経歴書
+  pdfFilename: Dabin_Jung_Resume_JA.pdf
+  updated: "2026-12-25"
+
+ui:
+  nav:
+    - code: en
+      label: EN
+    - code: ja
+      label: JA
+    - code: kr
+      label: KR
+    - code: cn
+      label: CN
+  downloadPdfLabel: PDFダウンロード
+  sectionTitles:
+    profile: プロフィール
+    experience: 職務経歴
+    skills: スキル
+    education: 学歴
+    certifications: 認定資格
+    languages: 言語
+  labels:
+    techStack: 技術スタック
+    scale: 体制
+
+header:
+  name: 鄭 多斌（ジョン　ダビン）
+  role: シニアソフトウェアエンジニア | .NETバックエンド & Angular
+  location: 東京, 日本
+  email: ballban@hotmail.com
+  github: ballban
+  linkedin: jungdabin
+
+profile:
+  summary: 製造業、フィンテック、エンタープライズ領域で C#/.NET と SQL Server を用いた業務 Web システム開発に 6年以上従事してきたシニアソフトウェアエンジニア。
+  highlights:
+    - ASP.NET/.NET Core、RESTful API 開発、データベース設計、SQL パフォーマンスチューニングに強みを持つバックエンド志向のエンジニア。
+    - 直近のプロジェクトでは Angular/TypeScript 開発にも領域を広げ、業務 Web アプリケーション向けのダッシュボードおよびレポート機能を実装。
+    - Azure 認定資格（AZ-204）を保有し、Azure DevOps ワークフローおよびクラウドデプロイの実務経験を有する。
+
+experience:
+  - company: Avanade Inc.
+    employmentType: 正社員
+    period: 2023年12月 - 2026年11月
+    title: シニアアナリスト / バックエンド開発者
+    location: 東京, 日本
+    projects:
+      - name: 半導体メーカー向け社内データ分析プラットフォーム
+        period: 2024年11月 - 2026年11月
+        description: 半導体製造レポーティングおよびデータ分析プラットフォーム。
+        techStack: .NET Core, EF Core, Angular, SQL Server
+        scale: 6〜20名のクロスファンクショナルチーム
+        bullets:
+          - 製造レポーティング向けに Angular/TypeScript の分析ダッシュボード 18 画面および C#/.NET Core の API 44 本を実装。
+          - インデックス設計と実行計画の最適化により、集計負荷の高い SQL Server クエリのパフォーマンスを改善。
+          - 6〜20名のクロスファンクショナルチームにおいて、ETL・データ処理ワークフローを支援。
+      - name: エンタープライズシステム設計・デジタルトランスフォーメーションプロジェクト
+        period: 2024年4月 - 2024年10月
+        description: 要件分析、システム/DB/API 設計、ウォーターフォール開発。
+        techStack: 要件分析、システム/DB/API 設計、ウォーターフォール開発
+        scale: 6〜20名体制（オフショア開発チーム連携）
+        bullets:
+          - Excel での手作業業務を Web システム化する要件分析・上流設計を主導（100 以上の画面、50 以上の DB スキーマ）。
+          - DB スキーマ、API 仕様、画面設計を定義し、オフショア開発チームとの進捗管理を担当（6〜20名体制）。
+
+  - company: Growth & Communications Inc.
+    employmentType: 正社員
+    period: 2021年10月 - 2023年11月
+    title: ソフトウェアエンジニア
+    location: 東京, 日本
+    projects:
+      - name: 中古車取引・輸出プラットフォーム
+        period: 2023年1月 - 2023年11月
+        description: 10年以上稼働し 100万以上の登録ユーザーを持つレガシー Web プラットフォーム。
+        techStack: ASP.NET, .NET Framework, SQL Server, Redis, Jenkins, GCP
+        scale: 5名体制
+        bullets:
+          - 10年以上稼働し 100万以上の登録ユーザーを持つレガシー Web プラットフォームにて、新規画面開発と既存機能改善を担当。
+          - Jenkins を用いた自動テスト・デプロイパイプラインを運用し、継続的な本番リリースを支援。
+      - name: 金融投資分析システム バックエンド再構築
+        period: 2022年5月 - 2022年12月
+        description: レガシーバックエンドの移行・再構築および自動テストツールの開発。
+        techStack: ASP.NET, .NET Framework, SQL Server, VBA, Google Apps Script
+        scale: 3名体制
+        bullets:
+          - API 20 本以上に及ぶレガシーバックエンド機能の移行・再構築を実施。
+          - C# と Google Apps Script で自動テストツールを作成し、検証業務を効率化して手動テスト工数を削減。
+      - name: 銀行システム OTP 認証開発
+        period: 2021年10月 - 2022年3月
+        description: 厳格なセキュリティ・品質基準の下での大手銀行システム向け OTP 認証機能開発。
+        techStack: ASP.NET, .NET Framework, JavaScript, Oracle DB
+        scale: 5名体制
+        bullets:
+          - 厳格なセキュリティ・品質基準の下、大手銀行システム向け OTP 認証機能（5画面）を開発・提供。
+
+  - company: W2 Solution Co., Ltd.
+    employmentType: 正社員
+    period: 2020年12月 - 2021年9月
+    title: ソフトウェアエンジニア
+    location: 東京, 日本
+    projects:
+      - name: E コマース製品開発
+        period: 2020年12月 - 2021年8月
+        description: 顧客別カスタマイズ版および標準製品の開発・保守。
+        techStack: ASP.NET, C#, .NET Framework, SQL Server
+        scale: 3名体制（カスタマイズ版） / 20名体制（標準製品）
+        bullets:
+          - 顧客別カスタマイズ版 20 以上（3名体制）の機能開発・不具合修正を主担当し、標準製品（20名体制）の開発・保守にも参画。
+
+  - company: AVAIL Corporation
+    employmentType: 正社員
+    period: 2019年8月 - 2020年11月
+    title: ジュニアソフトウェアエンジニア
+    location: 東京, 日本
+    projects:
+      - name: アパレル管理システム開発
+        period: 2019年8月 - 2020年11月
+        description: データ不具合の根本原因分析および SQL クエリ最適化。
+        techStack: VB.NET, C#, SQL
+        scale: 2名体制
+        bullets:
+          - データ不具合の根本原因分析および SQL クエリ最適化を行い、システムの安定性と保守性を向上。
+
+skills:
+  - category: バックエンド
+    items:
+      - C#
+      - .NET Core
+      - .NET Framework
+      - ASP.NET
+      - EF Core
+      - RESTful API
+      - VB.NET
+  - category: フロントエンド
+    items:
+      - Angular
+      - TypeScript
+      - JavaScript
+      - HTML5
+      - CSS3
+  - category: データベース / キャッシュ
+    items:
+      - SQL Server
+      - Oracle
+      - Redis
+  - category: クラウド / DevOps
+    items:
+      - Azure
+      - Azure DevOps
+      - GCP
+      - Jenkins
+      - GitHub Actions
+      - CI/CD
+
+education:
+  - school: 清華大学
+    url: https://www.tsinghua.edu.cn/
+    period: 2010年9月 - 2015年6月
+    degree: 管理学学士（会計学）
+    location: 北京, 中国
+
+certifications:
+  - name: Azure Developer Associate (AZ-204)
+    year: "2024"
+  - name: Azure Fundamentals (AZ-900)
+    year: "2024"
+  - name: Python 3 Certified Data Analyst Examination (Japan)
+    year: "2022"
+
+languages:
+  - name: 韓国語
+    level: ネイティブ
+  - name: 中国語
+    level: ネイティブ
+  - name: 日本語
+    level: ビジネスレベル / N1
+  - name: 英語
+    level: 業務対応可能 / TOEIC 855

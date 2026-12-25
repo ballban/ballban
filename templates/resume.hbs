@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="{{meta.lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{meta.title}}</title>
+    <meta name="description" content="{{header.role}}" />
+    <link rel="stylesheet" href="{{cssPath}}" />
+  </head>
+  <body>
+    <main class="wrapper">
+      <header class="basic">
+        <div class="basic-actions no-print" aria-label="Resume actions">
+          <nav class="language-switcher" aria-label="Language switcher">
+            {{#each navLinks}}
+              {{#if this.isCurrent}}
+                <span class="lang-link is-current" aria-current="page">{{this.label}}</span>
+              {{else}}
+                <a class="lang-link" href="{{this.href}}">{{this.label}}</a>
+              {{/if}}
+              {{#unless @last}}<span class="lang-sep" aria-hidden="true">/</span>{{/unless}}
+            {{/each}}
+          </nav>
+          <a class="pdf-btn" href="{{pdfPath}}" download="{{meta.pdfFilename}}">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z" />
+            </svg>
+            <span>{{ui.downloadPdfLabel}}</span>
+          </a>
+        </div>
+
+        <div class="header-main">
+          <h1 class="name">{{header.name}}</h1>
+          <p class="role">{{header.role}}</p>
+          <ul class="contact">
+            <li class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+              </svg>
+              <span>{{header.location}}</span>
+            </li>
+            <li class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5 8-5V7H4Zm16 10V9.7l-7.47 4.67a1 1 0 0 1-1.06 0L4 9.7V17h16Z" />
+              </svg>
+              <a href="mailto:{{header.email}}">{{header.email}}</a>
+            </li>
+            <li class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+              </svg>
+              <a href="https://github.com/{{header.github}}" target="_blank" rel="noopener noreferrer">github.com/{{header.github}}</a>
+            </li>
+            <li class="contact-item">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.5 18v-7.5H6V18h2.5ZM7.25 9.4a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9ZM18 18v-4.1c0-2.2-1.18-3.22-2.75-3.22-1.27 0-1.84.7-2.16 1.19v-1.02H10.6c.03.68 0 7.15 0 7.15h2.49v-4c0-.21.02-.43.08-.58.17-.43.56-.88 1.22-.88.86 0 1.21.66 1.21 1.62V18H18Z" />
+              </svg>
+              <a href="https://www.linkedin.com/in/{{header.linkedin}}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{header.linkedin}}</a>
+            </li>
+          </ul>
+        </div>
+      </header>
+
+      <section class="resume-section profile">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.42 0-8 2.24-8 5v1a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1c0-2.76-3.58-5-8-5Z" />
+          </svg>
+          <span>{{ui.sectionTitles.profile}}</span>
+        </h2>
+        <div class="section-content">
+          <p class="profile-summary">{{profile.summary}}</p>
+          {{#if profile.highlights.length}}
+            <ul class="bullet-list">
+              {{#each profile.highlights}}
+                <li>{{this}}</li>
+              {{/each}}
+            </ul>
+          {{/if}}
+        </div>
+      </section>
+
+      <section class="resume-section experience">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v3H3V8a2 2 0 0 1 2-2h4V4Zm2 2h2V4h-2v2Zm-8 7h8v1a1 1 0 0 0 2 0v-1h8v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6Z" />
+          </svg>
+          <span>{{ui.sectionTitles.experience}}</span>
+        </h2>
+        <div class="section-content">
+          {{#each experience}}
+            <article class="experience-entry">
+              <div class="entry-header">
+                <div class="entry-row">
+                  <div class="entry-primary">
+                    <span class="company">{{this.company}}</span>
+                    <span class="employment-type">{{this.employmentType}}</span>
+                  </div>
+                  <span class="date">{{this.period}}</span>
+                </div>
+                <div class="entry-row entry-subrow">
+                  <span class="job-title">{{this.title}}</span>
+                  <span class="location">{{this.location}}</span>
+                </div>
+              </div>
+
+              <div class="projects">
+                {{#each this.projects}}
+                  <div class="project">
+                    <div class="project-header">
+                      <h3 class="project-name">{{this.name}}</h3>
+                      <span class="date project-date">{{this.period}}</span>
+                    </div>
+                    {{#if this.description}}
+                      <p class="project-description">{{this.description}}</p>
+                    {{/if}}
+                    {{#if (or this.techStack this.scale)}}
+                      <p class="project-meta">
+                        {{#if this.techStack}}
+                          <span class="meta-item"><strong>{{../../ui.labels.techStack}}:</strong> {{this.techStack}}</span>
+                        {{/if}}
+                        {{#if this.scale}}
+                          <span class="meta-item"><strong>{{../../ui.labels.scale}}:</strong> {{this.scale}}</span>
+                        {{/if}}
+                      </p>
+                    {{/if}}
+                    <ul class="bullet-list project-bullets">
+                      {{#each this.bullets}}
+                        <li>{{this}}</li>
+                      {{/each}}
+                    </ul>
+                  </div>
+                {{/each}}
+              </div>
+            </article>
+            {{#unless @last}}<hr class="divider" aria-hidden="true" />{{/unless}}
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="resume-section education">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 2 8l10 5 8-4v6h2V8L12 3Zm-6 8.3V15c0 1.9 2.69 3.5 6 3.5s6-1.6 6-3.5v-3.7l-6 3-6-3Z" />
+          </svg>
+          <span>{{ui.sectionTitles.education}}</span>
+        </h2>
+        <div class="section-content">
+          {{#each education}}
+            <div class="education-item">
+              <div class="entry-row">
+                <span class="institution">
+                  <a href="{{this.url}}" target="_blank" rel="noopener noreferrer">{{this.school}}</a>
+                </span>
+                <span class="date">{{this.period}}</span>
+              </div>
+              <div class="entry-row entry-subrow">
+                <span class="degree">{{this.degree}}</span>
+                <span class="location">{{this.location}}</span>
+              </div>
+            </div>
+          {{/each}}
+        </div>
+      </section>
+
+      <section class="resume-section skills">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m14.7 6.3 3 3-9.4 9.4-3.7.7.7-3.7 9.4-9.4Zm1.4-1.4 1.3-1.3a1 1 0 0 1 1.4 0l1.6 1.6a1 1 0 0 1 0 1.4L19.1 7.9l-3-3ZM4 21h16v2H4v-2Z" />
+          </svg>
+          <span>{{ui.sectionTitles.skills}}</span>
+        </h2>
+        <div class="section-content">
+          <div class="skills-list">
+            {{#each skills}}
+              <div class="skill-row">
+                <span class="skill-category">{{this.category}}</span>
+                <span class="skill-items">{{join this.items " / "}}</span>
+              </div>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section certifications">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a6 6 0 0 0-3 11.2V22l3-2 3 2v-8.8A6 6 0 0 0 12 2Zm0 8.5A2.5 2.5 0 1 1 14.5 8 2.5 2.5 0 0 1 12 10.5Z" />
+          </svg>
+          <span>{{ui.sectionTitles.certifications}}</span>
+        </h2>
+        <div class="section-content">
+          <ul class="simple-list">
+            {{#each certifications}}
+              <li class="cert-item">
+                <span class="cert-name">{{this.name}}</span>
+                <span class="date">{{this.year}}</span>
+              </li>
+            {{/each}}
+          </ul>
+        </div>
+      </section>
+
+      <section class="resume-section languages">
+        <h2 class="section-title">
+          <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm6.9 6h-3a14.4 14.4 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4.1A12.4 12.4 0 0 1 13.8 8h-3.6A12.4 12.4 0 0 1 12 4.1ZM4.3 14a8 8 0 0 1 0-4h3.5a15.8 15.8 0 0 0 0 4H4.3Zm.8 2h3a14.4 14.4 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.4-3.6A14.4 14.4 0 0 0 8.1 8ZM12 19.9a12.4 12.4 0 0 1-1.8-3.9h3.6a12.4 12.4 0 0 1-1.8 3.9Zm2.3-5.9H9.7a13.7 13.7 0 0 1 0-4h4.6a13.7 13.7 0 0 1 0 4Zm.2 5.6A14.4 14.4 0 0 0 15.9 16h3a8 8 0 0 1-4.4 3.6Zm1.7-5.6a15.8 15.8 0 0 0 0-4h3.5a8 8 0 0 1 0 4h-3.5Z" />
+          </svg>
+          <span>{{ui.sectionTitles.languages}}</span>
+        </h2>
+        <div class="section-content">
+          <ul class="simple-list">
+            {{#each languages}}
+              <li class="lang-item">
+                <span class="lang-name">{{this.name}}</span>
+                <span class="lang-level">{{this.level}}</span>
+              </li>
+            {{/each}}
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
