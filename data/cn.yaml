@@ -2,7 +2,7 @@ meta:
   lang: zh
   title: 郑 多斌 - 简历
   pdfFilename: Dabin_Jung_Resume_CN.pdf
-  updated: "2026-12-25"
+  updated: "2026-12-26"
 
 ui:
   nav:
@@ -42,6 +42,22 @@ profile:
     - 持有 Azure 认证（AZ-204），具备 Azure DevOps 工作流与云端部署实践经验。
 
 experience:
+  - company: LiNKX Inc.
+    employmentType: 正社员
+    period: 2026年11月 - 至今
+    title: 软件工程师
+    location: 东京, 日本
+    projects:
+      - name: AI 辅助规格驱动开发流水线 & 业务需求定义 Agent (BRA)
+        period: 2026年11月 - 至今
+        description: 基于 Spec-Driven Development (SDD) 与 AI Agent 的自动化需求分析及开发流水线建设。
+        techStack: Kotlin, KMP (Kotlin Multiplatform), CMP (Compose Multiplatform), IBM Bob, AI Agents, Spec-Driven Development (SDD), LLM-as-a-Judge
+        scale: 60+ 人团队
+        bullets:
+          - 负责梳理与完善业务要件定义（BR / Business Requirement Analysis）文档，主导完成业务需求定义 Agent（BRA）的设计定稿，并与团队协作推进开发落地。
+          - 搭建并推进规格驱动开发（Spec-Driven Development, SDD）流水线，通过 Markdown 规格文档标准化系统行为，衔接业务意图（BRA/RDA）与技术架构实现，实现从业务需求到工程代码的规范化流转。
+          - 研究并制定 LLM-as-a-Judge 评估标准与实装方案，用于自动化校验大模型输出结果的逻辑正确性与生成质量。
+
   - company: Avanade Inc.
     employmentType: 全职
     period: 2023年12月 - 2026年11月
@@ -154,6 +170,17 @@ skills:
       - Jenkins
       - GitHub Actions
       - CI/CD
+  - category: 跨平台开发
+    items:
+      - Kotlin
+      - KMP
+      - CMP
+  - category: AI & Agent 开发
+    items:
+      - IBM Bob
+      - AI Agents
+      - Spec-Driven Development (SDD)
+      - LLM-as-a-Judge
 
 education:
   - school: 清华大学

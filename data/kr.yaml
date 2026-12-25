@@ -2,7 +2,7 @@ meta:
   lang: ko
   title: 정 다빈 - 이력서
   pdfFilename: Dabin_Jung_Resume_KR.pdf
-  updated: "2026-12-25"
+  updated: "2026-12-26"
 
 ui:
   nav:
@@ -42,6 +42,22 @@ profile:
     - Azure 자격증(AZ-204)을 보유하고 있으며 Azure DevOps 워크플로우와 클라우드 배포 실무 경험을 갖추고 있음.
 
 experience:
+  - company: LiNKX Inc.
+    employmentType: 정규직
+    period: 2026년 11월 - 현재
+    title: 소프트웨어 엔지니어
+    location: 도쿄, 일본
+    projects:
+      - name: AI 지원 스펙 주도 개발 파이프라인 & 비즈니스 요구사항 정의 에이전트 (BRA)
+        period: 2026년 11월 - 현재
+        description: 스펙 주도 개발(SDD)과 AI 에이전트 기반의 요구사항 분석 및 개발 파이프라인 구축.
+        techStack: Kotlin, KMP (Kotlin Multiplatform), CMP (Compose Multiplatform), IBM Bob, AI Agents, Spec-Driven Development (SDD), LLM-as-a-Judge
+        scale: 60명 이상 규모의 팀
+        bullets:
+          - 비즈니스 요구사항 분석(BR / Business Requirement Analysis) 문서를 체계화·보완하고, 비즈니스 요구사항 정의 에이전트(BRA)의 설계 최종화를 주도하며 팀과 협업하여 구현을 추진.
+          - 스펙 주도 개발(Spec-Driven Development, SDD) 파이프라인을 구축·추진하고 Markdown 명세서로 시스템 동작을 표준화하여, 비즈니스 의도(BRA/RDA)와 기술 아키텍처를 연결하고 요구사항에서 코드 구현까지 체계적인 흐름을 확립.
+          - LLM 출력 결과의 논리적 정합성과 생성 품질을 자동으로 검증하기 위해 LLM-as-a-Judge 평가 기준 및 구현 방안을 연구·수립.
+
   - company: Avanade Inc.
     employmentType: 정규직
     period: 2023년 12월 - 2026년 11월
@@ -154,6 +170,17 @@ skills:
       - Jenkins
       - GitHub Actions
       - CI/CD
+  - category: 멀티플랫폼
+    items:
+      - Kotlin
+      - KMP
+      - CMP
+  - category: AI 및 에이전트 개발
+    items:
+      - IBM Bob
+      - AI Agents
+      - Spec-Driven Development (SDD)
+      - LLM-as-a-Judge
 
 education:
   - school: 칭화대학교

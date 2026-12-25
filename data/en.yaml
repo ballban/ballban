@@ -2,7 +2,7 @@ meta:
   lang: en
   title: Dabin Jung - Resume
   pdfFilename: Dabin_Jung_Resume_EN.pdf
-  updated: "2026-12-25"
+  updated: "2026-12-26"
 
 ui:
   nav:
@@ -42,6 +42,22 @@ profile:
     - Azure-certified (AZ-204) with hands-on experience in Azure DevOps and cloud deployments.
 
 experience:
+  - company: LiNKX Inc.
+    employmentType: Permanent
+    period: Nov 2026 - Present
+    title: Software Engineer
+    location: Tokyo, Japan
+    projects:
+      - name: AI-Assisted Spec-Driven Development Pipeline & Business Requirement Agent (BRA)
+        period: Nov 2026 - Present
+        description: Automated requirements analysis and development pipeline powered by Spec-Driven Development (SDD) and AI Agents.
+        techStack: Kotlin, KMP (Kotlin Multiplatform), CMP (Compose Multiplatform), IBM Bob, AI Agents, Spec-Driven Development (SDD), LLM-as-a-Judge
+        scale: 60+ person team
+        bullets:
+          - Structured and refined Business Requirement Analysis (BR) documentation, led the final design of the Business Requirement Agent (BRA), and collaborated with the team to drive implementation.
+          - Built and advanced a Spec-Driven Development (SDD) pipeline using Markdown specifications to standardize system behavior, bridging business intent (BRA/RDA) with technical architecture for structured delivery from requirements to code.
+          - Researched and defined LLM-as-a-Judge evaluation criteria and implementation approaches to automatically validate the logical correctness and generation quality of LLM outputs.
+
   - company: Avanade Inc.
     employmentType: Permanent
     period: Dec 2023 - Nov 2026
@@ -154,6 +170,17 @@ skills:
       - Jenkins
       - GitHub Actions
       - CI/CD
+  - category: Multiplatform
+    items:
+      - Kotlin
+      - KMP
+      - CMP
+  - category: AI & Agentic Development
+    items:
+      - IBM Bob
+      - AI Agents
+      - Spec-Driven Development (SDD)
+      - LLM-as-a-Judge
 
 education:
   - school: Tsinghua University

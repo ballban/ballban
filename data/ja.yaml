@@ -2,7 +2,7 @@ meta:
   lang: ja
   title: 鄭 多斌 - 職務経歴書
   pdfFilename: Dabin_Jung_Resume_JA.pdf
-  updated: "2026-12-25"
+  updated: "2026-12-26"
 
 ui:
   nav:
@@ -42,6 +42,22 @@ profile:
     - Azure 認定資格（AZ-204）を保有し、Azure DevOps ワークフローおよびクラウドデプロイの実務経験を有する。
 
 experience:
+  - company: LiNKX Inc.
+    employmentType: 正社員
+    period: 2026年11月 - 現在
+    title: ソフトウェアエンジニア
+    location: 東京, 日本
+    projects:
+      - name: AI支援 仕様駆動開発パイプライン & 業務要件定義エージェント (BRA)
+        period: 2026年11月 - 現在
+        description: 仕様駆動開発（SDD）と AI エージェントを活用した要件分析・開発パイプラインの構築。
+        techStack: Kotlin, KMP (Kotlin Multiplatform), CMP (Compose Multiplatform), IBM Bob, AI Agents, Spec-Driven Development (SDD), LLM-as-a-Judge
+        scale: 60名以上体制
+        bullets:
+          - 業務要件定義（BR / Business Requirement Analysis）ドキュメントの整理・拡充を担当し、業務要件定義エージェント（BRA）の設計最終化を主導。チームと連携し開発・実装を推進。
+          - 仕様駆動開発（Spec-Driven Development, SDD）パイプラインを構築・推進し、Markdown 仕様書によってシステム振る舞いを標準化。業務意図（BRA/RDA）と技術アーキテクチャを連携させ、要件から実装コードへの一貫した開発フローを整備。
+          - LLM の出力結果における論理的妥当性と生成品質を自動検証するため、LLM-as-a-Judge の評価基準および実装方針を調査・策定。
+
   - company: Avanade Inc.
     employmentType: 正社員
     period: 2023年12月 - 2026年11月
@@ -154,6 +170,17 @@ skills:
       - Jenkins
       - GitHub Actions
       - CI/CD
+  - category: マルチプラットフォーム
+    items:
+      - Kotlin
+      - KMP
+      - CMP
+  - category: AI & エージェント開発
+    items:
+      - IBM Bob
+      - AI Agents
+      - Spec-Driven Development (SDD)
+      - LLM-as-a-Judge
 
 education:
   - school: 清華大学

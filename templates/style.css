@@ -439,7 +439,7 @@ ul {
 /* Print / PDF */
 @page {
   size: A4;
-  margin: 12mm 14mm;
+  margin: 10mm 13mm;
 }
 
 @media print {
@@ -456,8 +456,8 @@ ul {
   body {
     background: #ffffff !important;
     color: #111111 !important;
-    font-size: 9.5pt;
-    line-height: 1.38;
+    font-size: 9.4pt;
+    line-height: 1.32;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -508,12 +508,12 @@ ul {
   }
 
   .resume-section:not(:last-child) {
-    margin-bottom: 11pt;
+    margin-bottom: 8.5pt;
   }
 
   .section-title {
     font-size: 11pt;
-    margin-bottom: 6pt;
+    margin-bottom: 4.5pt;
     padding-bottom: 2pt;
     break-after: avoid;
     page-break-after: avoid;
@@ -554,7 +554,7 @@ ul {
   }
 
   .projects {
-    gap: 7pt;
+    gap: 5pt;
   }
 
   .project {
@@ -584,14 +584,22 @@ ul {
   }
 
   .bullet-list li {
-    margin-bottom: 1.5pt;
+    margin-bottom: 1pt;
   }
 
   .divider {
-    margin: 9pt auto;
+    margin: 6pt auto;
     width: 100%;
     break-before: avoid;
     page-break-before: avoid;
+  }
+
+  .skills-list {
+    gap: 2.5pt;
+  }
+
+  .simple-list {
+    gap: 2pt;
   }
 
   .resume-section:not(.basic):not(.experience) {
