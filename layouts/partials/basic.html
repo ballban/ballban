@@ -1,25 +1,39 @@
 {{- $basic := .data.basic }} {{- if $basic }}
-<section class="basic" style="position: relative">
+{{- $printLabel := "Save PDF" }}
+{{- if eq $.Site.Language.Lang "jp" }}
+  {{- $printLabel = "PDF保存" }}
+{{- else if eq $.Site.Language.Lang "kr" }}
+  {{- $printLabel = "PDF 저장" }}
+{{- else if eq $.Site.Language.Lang "cn" }}
+  {{- $printLabel = "导出 PDF" }}
+{{- end }}
+<section class="basic">
   {{- if $basic.avatar.show | and $basic.avatar.path }}
   <img class="avatar" src="{{ $basic.avatar.path }}" alt="avatar" />
   {{- end }}
 
-  <div
-    class="language-switcher no-print"
-    style="position: absolute; top: 0; right: 0; font-size: 0.9em; padding: 10px"
-  >
-    {{- $scratch := newScratch }} {{- range .Site.Home.AllTranslations }} {{- if ne .Language.Lang
-    $.Site.Language.Lang }} {{- $scratch.Add "links" (slice .) }} {{- end }} {{- end }} {{- $links
-    := $scratch.Get "links" }} {{- range $index, $element := $links }}
-    <a href="{{ .Permalink }}" style="text-decoration: none; color: inherit; font-weight: bold"
-      >{{.Language.LanguageName}}</a
+  <div class="basic-actions no-print">
+    <div class="language-switcher">
+      {{- $scratch := newScratch }} {{- range .Site.Home.AllTranslations }} {{- if ne .Language.Lang
+      $.Site.Language.Lang }} {{- $scratch.Add "links" (slice .) }} {{- end }} {{- end }} {{- $links
+      := $scratch.Get "links" }} {{- range $index, $element := $links }}
+      <a href="{{ .Permalink }}">{{ .Language.LanguageName }}</a>
+      {{- if ne (add $index 1) (len $links) }}
+      <span class="lang-sep">/</span>
+      {{- end }} {{- end }}
+    </div>
+    <button
+      type="button"
+      class="print-btn"
+      onclick="window.print()"
+      aria-label="{{ $printLabel }}"
     >
-    {{- if ne (add $index 1) (len $links) }}
-    <span>/</span>
-    {{- end }} {{- end }}
+      <i class="fa-solid fa-print" aria-hidden="true"></i>
+      <span>{{ $printLabel }}</span>
+    </button>
   </div>
 
-  <div class="header" {{ if ne $basic.avatar.show true }}style="align-items: center;" {{ end }}>
+  <div class="header">
     {{- if $basic.name }}
     <h1 class="name">{{ $basic.name }}</h1>
     {{- if $basic.title }}

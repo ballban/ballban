@@ -118,11 +118,11 @@ small {
 
   max-width: $content-width;
   margin: 0 auto;
-  padding: $spacing-unit * 2;
+  padding: $spacing-unit * 1.25 $spacing-unit * 2 $spacing-unit * 1.5;
 
   section {
     &:not(:last-child) {
-      margin-bottom: $spacing-unit * 1.5;
+      margin-bottom: $spacing-unit * 1.1;
     }
 
     .section-title {
@@ -244,20 +244,78 @@ small {
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-between;
+    align-items: flex-start;
+    gap: $spacing-unit;
 
     .avatar {
       max-height: 100px;
     }
 
+    .basic-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex: 0 0 auto;
+      font-size: $small-font-size;
+      white-space: nowrap;
+      padding-top: 0.25rem;
+
+      .language-switcher {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+
+        a {
+          text-decoration: none;
+          color: $text-second-color;
+          font-weight: 600;
+          transition: color 0.2s ease;
+
+          &:hover {
+            color: $theme-color;
+          }
+        }
+
+        .lang-sep {
+          color: $text-third-color;
+        }
+      }
+
+      .print-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.25rem 0.65rem;
+        font-size: 0.85em;
+        font-weight: 600;
+        color: $theme-color;
+        background: transparent;
+        border: 1px solid $theme-color;
+        border-radius: 999px;
+        cursor: pointer;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+
+        &:hover {
+          background: $theme-color;
+          color: #ffffff;
+        }
+      }
+    }
+
     .header {
       display: flex;
       flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
       flex-grow: 1;
+      min-width: 0;
 
       .name {
         font-size: $huge-font-size;
         margin-top: 0;
-        margin-bottom: $spacing-unit / 4;
+        margin-bottom: $spacing-unit / 8;
       }
 
       .title {
@@ -265,12 +323,15 @@ small {
         font-size: $middle-font-size;
         font-weight: $base-font-weight;
         margin-top: 0;
-        margin-bottom: $spacing-unit / 4;
+        margin-bottom: $spacing-unit / 3;
       }
 
       .contact {
         display: flex;
         flex-wrap: wrap;
+        justify-content: flex-start !important;
+        gap: 0.15rem 0;
+        font-size: $small-font-size;
 
         .contact-item {
           display: inline-flex;
@@ -385,6 +446,16 @@ small {
 
 // ─── Responsive ───────────────────────────────────────────────────────────────
 
+@media only screen and (max-width: 1160px) {
+  .wrapper {
+    .basic {
+      .basic-actions {
+        padding-right: 56px;
+      }
+    }
+  }
+}
+
 @media only screen and (max-width: 767px) {
   body {
     padding: 0;
@@ -411,6 +482,14 @@ small {
 
     .basic {
       flex-direction: column;
+      gap: $spacing-unit / 2;
+
+      .basic-actions {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        padding-right: 56px;
+      }
 
       .avatar {
         display: block;
@@ -419,7 +498,8 @@ small {
       }
 
       .header {
-        text-align: center;
+        align-items: flex-start;
+        text-align: left;
 
         .contact {
           flex-direction: column;
@@ -517,6 +597,19 @@ section,
 }
 
 @media print {
+  :root,
+  [data-theme="dark"] {
+    --text-color: #1f2328 !important;
+    --text-second-color: #3f4650 !important;
+    --text-third-color: #5f6b7a !important;
+    --background-color: #ffffff !important;
+    --theme-color: #1da1f2 !important;
+  }
+
+  @page {
+    margin: 12mm 14mm;
+  }
+
   .no-print {
     display: none !important;
   }
@@ -528,8 +621,58 @@ section,
     print-color-adjust: exact;
   }
 
+  html,
   body {
+    background: #ffffff !important;
+    color: #1f2328 !important;
     padding: 0;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .wrapper {
+    max-width: none;
+    padding: 0;
+    background: #ffffff !important;
+
+    section:not(:last-child) {
+      margin-bottom: 14px;
+    }
+
+    .basic {
+      margin-bottom: 12px;
+
+      .header {
+        .contact {
+          flex-direction: row !important;
+          justify-content: flex-start !important;
+
+          .contact-item:not(:last-child)::after {
+            content: $contact-delimiter !important;
+            color: var(--text-third-color);
+            margin: 0 0.5em;
+          }
+        }
+      }
+    }
+
+    .experience,
+    .education {
+      .items {
+        .item {
+          padding-bottom: 12px;
+          margin-bottom: 12px;
+        }
+
+        .divider {
+          top: -6px;
+        }
+      }
+    }
+  }
+
+  a {
+    color: #1f2328 !important;
   }
 
   .footer {
